@@ -1,0 +1,38 @@
+name: CI - Robotin Medicina
+
+on:
+  push:
+    branches:
+      - develop
+
+  pull_request:
+    branches:
+      - develop
+
+permissions:
+  contents: read
+
+jobs:
+  pruebas-prolog:
+    name: Validar Medicina (Prolog)
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Instalar SWI-Prolog
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y swi-prolog-nox
+
+      - name: Verificar instalacion
+        run: swipl --version
+
+      - name: Validar carga de Medicina
+        working-directory: robotin_medicina
+        run: swipl -q -t halt -s medicina.pl
+
+      - name: Ejecutar pruebas de Prolog
+        working-directory: robotin_medicina
+        run: swipl -q -s medicina.pl -g run_tests -t halt
