@@ -1,0 +1,39 @@
+// levantando data base
+docker compose up -d
+
+//comprobando el estado
+docker coompose ps
+
+//consultar los registros
+docker compose logs postgres
+
+//comprobar las tablas
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "\d farmacia.*"
+
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "\d farmacia.producto"
+
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "\d farmacia.inventario"
+
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "\d farmacia.usuario_app"
+
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "\d farmacia.enfermedad"
+
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "\d farmacia.producto_enfermedad"
+
+// hacer consultas 
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT producto_id, nombre, principio_activo, presentacion, requiere_receta FROM farmacia.producto;"
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT DISTINCT ON (i.producto_id, i.sucursal_id) p.nombre, s.nombre AS sucursal, i.fecha, i.existencias FROM farmacia.inventario i JOIN farmacia.producto p ON p.producto_id = i.producto_id JOIN farmacia.sucursal s ON s.sucursal_id = i.sucursal_id ORDER BY i.producto_id, i.sucursal_id, i.fecha DESC;"
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT usuario_id, usuario, rol, cliente_id, sucursal_id FROM farmacia.usuario_app;"
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT e.nombre AS enfermedad, p.nombre AS producto FROM farmacia.producto_enfermedad pe JOIN farmacia.enfermedad e ON e.enfermedad_id = pe.enfermedad_id JOIN farmacia.producto p ON p.producto_id = pe.producto_id ORDER BY e.nombre;"
+
+//consulta laboratorio
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT laboratorio_id, nombre, tipo FROM farmacia.laboratorio ORDER BY laboratorio_id;"
+
+//consulta al abastecimiento
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT estado, COUNT(*) AS cantidad FROM farmacia.abastecimiento GROUP BY estado ORDER BY estado;"
+
+//consulta revisar prouductos y sus laboratorios
+docker compose exec postgres psql -U robotin -d robotin_farmacia -c "SELECT p.nombre AS producto, l.nombre AS laboratorio, l.tipo FROM farmacia.producto p JOIN farmacia.laboratorio l ON l.laboratorio_id = p.laboratorio_id ORDER BY p.producto_id;"
+
+// para abrir postgres y hacele consultas
+docker compose exec postgres psql -U robotin -d robotin_farmacia
