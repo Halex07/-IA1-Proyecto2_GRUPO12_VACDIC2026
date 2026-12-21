@@ -203,3 +203,13 @@ test(rinitis_respiratorio, [nondet]) :- enfermedad_compatible(caso_respiratorio,
 test(ibuprofeno_dengue_bloqueado, [nondet]) :- medicamento_no_seguro(caso_fiebre,ibuprofeno,condicion_del_caso(sospecha_dengue)).
 test(interaccion_bidireccional, [nondet]) :- interaccion_detectada(omeprazol,ibuprofeno,requiere_revision_por_gastritis).
 :- end_tests(robotin_medicina).
+
+% Convierte las contradicciones en texto para Python.
+contradicciones_texto(Caso, Textos) :-
+    lista_contradicciones(Caso, Lista),
+    maplist(term_string, Lista, Textos).
+
+% Convierte las interacciones en texto para Python.
+interacciones_texto(Medicamentos, Textos) :-
+    verificar_interacciones(Medicamentos, Resultado),
+    maplist(term_string, Resultado, Textos).
