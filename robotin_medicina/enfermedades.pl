@@ -127,15 +127,6 @@ enfermedad_asociada(asma, broncoespasmo).
 enfermedad_asociada(bronquitis, broncoespasmo).
 enfermedad_asociada(sinusitis, infeccion_secundaria).
 
-signo_alarma(dolor_abdominal_intenso).
-signo_alarma(vomitos_persistentes).
-signo_alarma(sangrado).
-signo_alarma(dificultad_respiratoria).
-signo_alarma(confusion).
-signo_alarma(desmayo).
-signo_alarma(deshidratacion_severa).
-signo_alarma(dolor_toracico).
-
 % ----------------------------------------------------------------------------
 % 9. ENFERMEDADES ASOCIADAS Y SIGNOS DE ALARMA
 % ----------------------------------------------------------------------------

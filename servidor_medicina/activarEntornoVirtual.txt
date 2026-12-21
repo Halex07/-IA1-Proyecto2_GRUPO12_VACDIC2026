@@ -1,0 +1,16 @@
+
+// parte virtual
+1.  python -m venv .venv
+2.  .\.venv\Scripts\Activate.ps1
+
+// para salir del entorno virtual
+deactivate
+
+// instalar Janus
+python -m pip install --upgrade pip
+python -m pip install janus-swi==1.5.2
+
+//probando la comunicacion entre python y prolog
+$env:SWIPL = "C:\Program Files\swipl\bin\swipl.exe"
+$env:Path = "C:\Program Files\swipl\bin;$env:Path"
+python -c "import janus_swi as janus; print(janus.query_once('X is 10 + 20.'))"
