@@ -1,0 +1,26 @@
+name: robotin_citas
+
+services:
+  postgres_citas:
+    image: postgres:17
+    container_name: robotin_citas_db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: robotin_citas
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?falta en .env}
+      CITAS_PASSWORD: ${CITAS_PASSWORD:?falta en .env}
+    ports:
+      - "5433:5432"
+    volumes:
+      - citas_data:/var/lib/postgresql/data
+      - ./citas.sql:/docker-entrypoint-initdb.d/01_citas.sql:ro
+      - ./clave.sql:/docker-entrypoint-initdb.d/02_clave.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -h 127.0.0.1 -U postgres -d robotin_citas"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  citas_data:
