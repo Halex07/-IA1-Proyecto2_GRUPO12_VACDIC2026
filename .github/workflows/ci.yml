@@ -1,0 +1,19 @@
+name: ci
+on: [pull_request]
+jobs:
+  base:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env: {POSTGRES_PASSWORD: ci}
+        ports: ["5432:5432"]
+        options: --health-cmd pg_isready --health-interval 5s --health-retries 10
+    env: {PGHOST: localhost, PGUSER: postgres, PGPASSWORD: ci, PGDATABASE: postgres}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - run: python -m pytest
+      - run: psql -v ON_ERROR_STOP=1 -c "CREATE ROLE robotin_citas" -f db/citas.sql -f tests/permisos_citas.sql
