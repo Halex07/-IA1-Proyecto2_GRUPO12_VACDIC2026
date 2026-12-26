@@ -1,5 +1,11 @@
 pyjwt
 pytest
 psycopg[binary]
-
 pandas
+scikit-learn
+matplotlib
+sqlalchemy
+psycopg2-binary
+papermill
+nbformat
+ipykernel
