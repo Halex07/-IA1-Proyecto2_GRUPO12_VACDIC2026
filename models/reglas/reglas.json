@@ -1,0 +1,208 @@
+{
+ "parametros": {
+  "soporte_min": 0.003,
+  "confianza_min": 0.2,
+  "algoritmo": "fpgrowth"
+ },
+ "nivel": "producto_id",
+ "reglas": [
+  {
+   "antecedente": {
+    "id": 18,
+    "nombre": "Multiversina",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 9,
+    "nombre": "Suero oral",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.02984,
+   "confianza": 0.7583,
+   "lift": 8.045
+  },
+  {
+   "antecedente": {
+    "id": 9,
+    "nombre": "Suero oral",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 18,
+    "nombre": "Multiversina",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.02984,
+   "confianza": 0.3165,
+   "lift": 8.045
+  },
+  {
+   "antecedente": {
+    "id": 17,
+    "nombre": "Vibranium-C",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 8,
+    "nombre": "Vitamina C",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.02623,
+   "confianza": 0.7619,
+   "lift": 6.875
+  },
+  {
+   "antecedente": {
+    "id": 8,
+    "nombre": "Vitamina C",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 17,
+    "nombre": "Vibranium-C",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.02623,
+   "confianza": 0.2367,
+   "lift": 6.875
+  },
+  {
+   "antecedente": {
+    "id": 5,
+    "nombre": "Antigripal",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 7,
+    "nombre": "Pañuelos desechables",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.1282,
+   "confianza": 0.5775,
+   "lift": 4.26
+  },
+  {
+   "antecedente": {
+    "id": 7,
+    "nombre": "Pañuelos desechables",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 5,
+    "nombre": "Antigripal",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.1282,
+   "confianza": 0.9456,
+   "lift": 4.26
+  },
+  {
+   "antecedente": {
+    "id": 5,
+    "nombre": "Antigripal",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 6,
+    "nombre": "Jarabe para la tos",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.08984,
+   "confianza": 0.4047,
+   "lift": 4.094
+  },
+  {
+   "antecedente": {
+    "id": 6,
+    "nombre": "Jarabe para la tos",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "consecuente": {
+    "id": 5,
+    "nombre": "Antigripal",
+    "requiere_receta": false,
+    "disponible": true
+   },
+   "soporte": 0.08984,
+   "confianza": 0.9088,
+   "lift": 4.094
+  }
+ ],
+ "mas_vendidos": [
+  {
+   "id": 5,
+   "nombre": "Antigripal",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 3,
+   "nombre": "Acetaminofén",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 7,
+   "nombre": "Pañuelos desechables",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 8,
+   "nombre": "Vitamina C",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 4,
+   "nombre": "Ibuprofeno",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 6,
+   "nombre": "Jarabe para la tos",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 9,
+   "nombre": "Suero oral",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 10,
+   "nombre": "Omeprazol",
+   "requiere_receta": false,
+   "disponible": true
+  },
+  {
+   "id": 13,
+   "nombre": "Metformina",
+   "requiere_receta": true,
+   "disponible": true
+  },
+  {
+   "id": 12,
+   "nombre": "Loratadina",
+   "requiere_receta": false,
+   "disponible": true
+  }
+ ]
+}

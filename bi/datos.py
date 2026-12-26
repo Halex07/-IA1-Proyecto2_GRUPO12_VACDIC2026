@@ -4,7 +4,7 @@ import os
 import pandas as pd
 from sqlalchemy import create_engine, text
 
-TABLAS = ["venta", "detalle_venta", "producto", "sucursal", "laboratorio", "inventario",
+TABLAS = ["cliente", "venta", "detalle_venta", "producto", "sucursal", "laboratorio", "inventario",
           "abastecimiento", "promocion", "evento_sucursal", "reporte_epidemiologico"]
 
 
