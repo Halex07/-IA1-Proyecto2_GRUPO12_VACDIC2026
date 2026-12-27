@@ -1,0 +1,25 @@
+{
+  "todos": {
+    "acierto_reglas": 0.6241496598639455,
+    "acierto_hibrido": 0.7806122448979592,
+    "acierto_mas_vendidos": 0.7210884353741497,
+    "casos": 588,
+    "corte": "2026-10-05",
+    "canastas_entrenamiento": 5477,
+    "canastas_prueba": 623,
+    "reglas": 8
+  },
+  "rol_cliente": {
+    "acierto_reglas": 0.6241496598639455,
+    "acierto_hibrido": 0.7806122448979592,
+    "acierto_mas_vendidos": 0.7210884353741497,
+    "casos": 588,
+    "corte": "2026-10-05",
+    "canastas_entrenamiento": 5477,
+    "canastas_prueba": 623,
+    "reglas": 8
+  },
+  "soporte_min": 0.003,
+  "confianza_min": 0.2,
+  "algoritmo": "fpgrowth"
+}

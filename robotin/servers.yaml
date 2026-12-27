@@ -1,0 +1,8 @@
+# Direcciones de las tarjetas (nunca en el código). Cada una corre en la computadora de su responsable.
+# Con Tailscale usen el nombre o la IP 100.x de cada computadora.
+servidores:
+  medicina:  {etiqueta: "Medicina",           url: "http://localhost:8001/mcp"}
+  soporte:   {etiqueta: "Soporte al cliente", url: "http://localhost:8002/mcp"}
+  marketing: {etiqueta: "Marketing",          url: "http://localhost:8003/mcp"}
+  basedatos: {etiqueta: "Base de datos",      url: "http://localhost:8004/mcp"}
+  citas:     {etiqueta: "Citas",              url: "http://localhost:8005/mcp"}

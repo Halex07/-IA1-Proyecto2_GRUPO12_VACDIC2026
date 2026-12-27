@@ -1,0 +1,27 @@
+services:
+  farmacia:
+    image: postgres:16
+    container_name: robotin-farmacia
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${DB_OWNER_PASSWORD}
+      POSTGRES_DB: farmacia
+      CLIENTE_PW: ${CLIENTE_PW}
+      FARMACEUTICO_PW: ${FARMACEUTICO_PW}
+      GERENTE_PW: ${GERENTE_PW}
+      AUTH_PW: ${AUTH_PW}
+    ports:
+      - "5433:5432"
+    volumes:
+      - farmacia_datos:/var/lib/postgresql/data
+      - ./01_esquema.sql:/docker-entrypoint-initdb.d/01_esquema.sql:ro
+      - ./02_datos_ejemplo.sql:/docker-entrypoint-initdb.d/02_datos_ejemplo.sql:ro
+      - ./03_verificar.sql:/docker-entrypoint-initdb.d/03_verificar.sql:ro
+      - ./roles.sql:/docker-entrypoint-initdb.d/04_roles.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d farmacia"]
+      interval: 5s
+      retries: 10
+    restart: unless-stopped
+volumes:
+  farmacia_datos:

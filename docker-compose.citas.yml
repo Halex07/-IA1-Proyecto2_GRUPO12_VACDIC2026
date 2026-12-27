@@ -1,0 +1,12 @@
+services:
+  db-citas:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: citas
+      POSTGRES_USER: duenio
+      POSTGRES_PASSWORD: ${CITAS_OWNER_PASSWORD}
+      CITAS_APP_PASSWORD: ${CITAS_APP_PASSWORD}
+    ports: ["5433:5432"]
+    volumes:
+      - ./db/00_usuario_citas.sh:/docker-entrypoint-initdb.d/00_usuario.sh
+      - ./db/citas.sql:/docker-entrypoint-initdb.d/01_citas.sql

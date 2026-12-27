@@ -1,0 +1,25 @@
+# Tarjetas y herramientas que Robotín entrega al modelo según el rol. Una herramienta fuera de la lista nunca llega al modelo.
+# Complementa (no reemplaza) los permisos de los servidores y de PostgreSQL.
+confirmar:   # modifican datos: Robotín pide confirmación al usuario antes de ejecutarlas
+  - agendar_cita
+  - cancelar_cita
+  - registrar_asistencia
+  - reindexar_catalogo
+roles:
+  cliente:
+    soporte:   [buscar_producto, consultar_precio, consultar_politica, buscar_en_internet]
+    basedatos: [listar_vistas, describir_vista, consultar]
+    citas:     [listar_servicios, consultar_disponibilidad, agendar_cita, mis_citas, cancelar_cita]
+    marketing: [productos_relacionados]
+  farmaceutico:
+    medicina:  [diagnosticar, recomendar_medicamento, verificar_interacciones, revisar_existencias, sugerir_alternativa]
+    soporte:   [buscar_producto, consultar_precio, consultar_politica, buscar_en_internet]
+    basedatos: [listar_vistas, describir_vista, consultar]
+    citas:     [listar_servicios, consultar_disponibilidad, agendar_cita, cancelar_cita, agenda_sucursal, registrar_asistencia]
+    marketing: [productos_relacionados]
+  gerente:
+    medicina:  [diagnosticar, recomendar_medicamento, verificar_interacciones, revisar_existencias, sugerir_alternativa]
+    soporte:   [buscar_producto, consultar_precio, consultar_politica, reindexar_catalogo, buscar_en_internet]
+    marketing: [evaluar_k, segmentar_clientes, describir_segmento, segmento_de_cliente, riesgo_abandono, clientes_en_riesgo, productos_relacionados, proponer_campana]
+    basedatos: [listar_vistas, describir_vista, consultar, explicar_consulta]
+    citas:     [listar_servicios, consultar_disponibilidad, agenda_sucursal]
