@@ -1,8 +1,5 @@
-.env
 *credentials*.json
+.env
 __pycache__/
+bitacora.log
 node_modules/
-
-indice.json
-
-bi/salida/

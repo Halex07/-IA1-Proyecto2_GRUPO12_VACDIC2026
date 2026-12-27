@@ -1,0 +1,14 @@
+# Computadora del integrante 4:  docker compose -f docker-compose.robotin.yml up -d --build
+# Ollama puede correr fuera de Docker (host.docker.internal). Las direcciones de las tarjetas están en robotin/servers.yaml.
+services:
+  robotin:
+    build: {context: ., dockerfile: robotin/Dockerfile}
+    env_file: .env
+    environment:
+      OLLAMA_URL: ${OLLAMA_URL:-http://host.docker.internal:11434}
+      BITACORA: /data/bitacora.log
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    ports: ["8501:8501"]
+    volumes: ["robotin_datos:/data"]
+volumes:
+  robotin_datos:
