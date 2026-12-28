@@ -151,6 +151,8 @@ def exportar(r, carpeta):
         clasificador=r["elegido"], umbral=r["umbral"], variables=r["cols"], horizonte_dias=HORIZONTE,
         fecha_corte_prueba=str(r["corte_prueba"].date()), fechas_entrenamiento=[str(c.date()) for c in r["cortes_entrenamiento"]],
         metricas=r["final"], todas=r["metricas"], prevalencia_prueba=r["prevalencia"], costo_campana=r["costo_campana"],
-        perdida_media_por_cliente=r["perdida"], version=pd.Timestamp.now().strftime("%Y%m%d%H%M")), indent=2, default=float), encoding="utf-8")
+        perdida_media_por_cliente=r["perdida"],
+        importancia={k: round(float(v), 5) for k, v in r["importancia"].head(10).items()},
+        medianas={k: float(v) for k, v in r["hoy"].median().items()}, desviaciones={k: float(v) for k, v in r["hoy"].std().fillna(0).items()}, version=pd.Timestamp.now().strftime("%Y%m%d%H%M")), indent=2, default=float), encoding="utf-8")
     pj = r["puntajes"].merge(r["hoy"].reset_index().rename(columns={"index": "cliente_id"}), on="cliente_id")
     (carpeta / "puntajes.json").write_text(pj.to_json(orient="records"), encoding="utf-8")

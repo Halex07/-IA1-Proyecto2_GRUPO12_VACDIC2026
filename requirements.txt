@@ -22,3 +22,7 @@ langchain-google-genai
 streamlit>=1.40
 pyyaml
 bcrypt
+mcp
+uvicorn
+google-api-python-client
+google-auth

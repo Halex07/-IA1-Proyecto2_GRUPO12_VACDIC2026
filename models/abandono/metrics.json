@@ -52,7 +52,7 @@
       ]
     ],
     "umbral": 0.1,
-    "roc_auc_validacion": 0.949614890885751,
+    "roc_auc_validacion": 0.9492939666238769,
     "costo_validacion": 4181.26
   },
   "todas": {
@@ -150,12 +150,60 @@
         ]
       ],
       "umbral": 0.1,
-      "roc_auc_validacion": 0.949614890885751,
+      "roc_auc_validacion": 0.9492939666238769,
       "costo_validacion": 4181.26
     }
   },
   "prevalencia_prueba": 0.35,
   "costo_campana": 5.0,
   "perdida_media_por_cliente": 143.13676470588234,
-  "version": "202612260104"
+  "importancia": {
+    "recencia": 0.10334,
+    "recencia_relativa": 0.02392,
+    "intervalo_medio": 0.01232,
+    "monto": 0.00731,
+    "frecuencia": 0.00662,
+    "compras_90d": 0.00247,
+    "tendencia": 0.00223,
+    "suc_1": 0.00166,
+    "n_categorias": 0.00157,
+    "suc_4": 0.00142
+  },
+  "medianas": {
+    "recencia": 18.5,
+    "frecuencia": 28.0,
+    "monto": 2198.5,
+    "monto_medio": 71.58588479501816,
+    "antiguedad": 462.5,
+    "compras_90d": 5.0,
+    "n_categorias": 8.0,
+    "uso_promos": 0.0,
+    "tendencia": 0.0,
+    "intervalo_medio": 16.06896551724138,
+    "recencia_relativa": 1.4114913718307145,
+    "afiliado_lealtad": 1.0,
+    "suc_1": 0.0,
+    "suc_2": 0.0,
+    "suc_3": 0.0,
+    "suc_4": 0.0
+  },
+  "desviaciones": {
+    "recencia": 120.3591890291452,
+    "frecuencia": 17.776735496990778,
+    "monto": 1403.577427248997,
+    "monto_medio": 21.297446945138596,
+    "antiguedad": 51.441963709136346,
+    "compras_90d": 5.032555081095259,
+    "n_categorias": 1.4110160830247902,
+    "uso_promos": 0.012950310702903867,
+    "tendencia": 3.5651204795369043,
+    "intervalo_medio": 25.416426437957668,
+    "recencia_relativa": 4.5259090392070505,
+    "afiliado_lealtad": 0.5018174252567527,
+    "suc_1": 0.4762569981546901,
+    "suc_2": 0.44838646296255114,
+    "suc_3": 0.3815602643018762,
+    "suc_4": 0.407819232762071
+  },
+  "version": "202612260708"
 }
