@@ -1,0 +1,6 @@
+mcp
+pyjwt
+pydantic
+uvicorn
+# Opcional (el enunciado pide janus). Necesita SWI-Prolog >= 9.1.12; si no se instala, se usa swipl como subproceso:
+# janus-swi

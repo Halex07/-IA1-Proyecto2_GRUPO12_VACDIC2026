@@ -1,3 +1,4 @@
+# Base de Citas (computadora del integrante 3). Puerto 5434 para no chocar con la base de la farmacia (5433).
 services:
   db-citas:
     image: postgres:16
@@ -6,7 +7,8 @@ services:
       POSTGRES_USER: duenio
       POSTGRES_PASSWORD: ${CITAS_OWNER_PASSWORD}
       CITAS_APP_PASSWORD: ${CITAS_APP_PASSWORD}
-    ports: ["5433:5432"]
+    ports: ["5434:5432"]
     volumes:
       - ./db/00_usuario_citas.sh:/docker-entrypoint-initdb.d/00_usuario.sh
       - ./db/citas.sql:/docker-entrypoint-initdb.d/01_citas.sql
+      - ./db/citas_datos.sql:/docker-entrypoint-initdb.d/02_datos.sql

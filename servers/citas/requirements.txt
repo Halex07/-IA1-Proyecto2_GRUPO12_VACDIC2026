@@ -1,0 +1,7 @@
+mcp
+pyjwt
+pydantic
+uvicorn
+psycopg[binary]
+google-api-python-client
+google-auth

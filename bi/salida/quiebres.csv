@@ -1,0 +1,20 @@
+llave,inicio,fin,semanas,esperado,real,signo,efecto_unidades,nivel,causa,tablas,detalle,efecto_dinero,importancia
+2,2026-08-03,2026-08-17,3,119.0,0.0,baja,-119.0,sucursal,cambio en la sucursal,venta + sucursal + evento_sucursal,remodelacion del 2026-08-03 al 2026-08-23: Remodelación del local; sucursal cerrada,-4437.78,119.0
+8,2026-06-01,2026-06-15,3,39.0,102.0,sube,63.0,producto,promoción,venta + promocion,«Vitamina C para tus defensas» del 2026-06-01 al 2026-06-21 con 30 % de descuento,2224.67,63.0
+1,2026-08-10,2026-08-10,1,54.0,88.0,sube,34.0,sucursal,ventas trasladadas desde otra sucursal,venta + sucursal + evento_sucursal,la sucursal 2 estuvo en remodelacion del 2026-08-03 al 2026-08-23,1489.34,34.0
+2,2026-03-02,2026-03-23,4,29.0,58.0,sube,29.0,producto,sustitución por desabasto de la marca,venta + producto + abastecimiento,el producto 1 con el mismo principio activo no fue surtido,1020.39,29.0
+vitaminas,2026-06-08,2026-06-08,1,18.0,45.0,sube,27.0,categoria,promoción,venta + promocion,«Vitamina C para tus defensas» del 2026-06-01 al 2026-06-21 con 30 % de descuento,901.64,27.0
+14,2025-08-18,2025-09-01,3,14.0,36.0,sube,22.0,producto,sin explicación en las tablas de contexto,venta,,913.76,22.0
+analgésico|Occidente,2025-12-22,2026-01-05,3,28.0,49.0,sube,21.0,categoria_region,brote respiratorio,venta + sucursal(región) + reporte_epidemiologico,"región Occidente: 1157 casos de IRA por semana, 4.5 veces lo normal",731.05,21.0
+1,2026-03-23,2026-04-06,3,16.0,0.0,baja,-16.0,producto,desabasto del laboratorio,venta + producto + laboratorio + abastecimiento,8 pedidos no surtidos o parciales (laboratorio 1) desde 2026-03-13,-672.22,16.0
+13,2026-03-09,2026-03-09,1,6.0,18.0,sube,12.0,producto,sin explicación en las tablas de contexto,venta,,329.72,12.0
+crónicos,2026-03-09,2026-03-09,1,6.0,18.0,sube,12.0,categoria,sin explicación en las tablas de contexto,venta,,329.72,12.0
+crónicos|Occidente,2026-03-09,2026-03-09,1,1.0,11.0,sube,10.0,categoria_region,sin explicación en las tablas de contexto,venta,,274.77,10.0
+vitaminas|Occidente,2026-06-01,2026-06-01,1,6.0,16.0,sube,10.0,categoria_region,promoción,venta + promocion,«Vitamina C para tus defensas» del 2026-06-01 al 2026-06-21 con 30 % de descuento,371.66,10.0
+vitaminas|Occidente,2026-08-17,2026-08-17,1,3.0,12.0,sube,9.0,categoria_region,sin explicación en las tablas de contexto,venta,,299.82,9.0
+vitaminas|Sur,2026-01-12,2026-01-12,1,2.0,11.0,sube,9.0,categoria_region,sin explicación en las tablas de contexto,venta,,352.02,9.0
+antialérgico|Occidente,2026-10-26,2026-10-26,1,1.0,9.0,sube,8.0,categoria_region,sin explicación en las tablas de contexto,venta,,343.44,8.0
+15,2025-08-11,2025-08-11,1,2.0,9.0,sube,7.0,producto,sin explicación en las tablas de contexto,venta,,314.67,7.0
+cuidado personal|Sur,2026-08-31,2026-08-31,1,2.0,9.0,sube,7.0,categoria_region,sin explicación en las tablas de contexto,venta,,291.33,7.0
+especialidades|Occidente,2026-11-16,2026-11-16,1,2.0,8.0,sube,6.0,categoria_region,sin explicación en las tablas de contexto,venta,,280.75,6.0
+antibiótico|Sur,2026-06-29,2026-06-29,1,1.0,5.0,sube,4.0,categoria_region,sin explicación en las tablas de contexto,venta,,171.27,4.0
